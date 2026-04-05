@@ -1,0 +1,8 @@
+// build.gradle (project root)
+// Top-level build file for Smart Study Manager
+
+plugins {
+    id 'com.android.application' version '8.13.2' apply false
+}
+
+// Nothing extra needed at project level for a single-module pure-Java app

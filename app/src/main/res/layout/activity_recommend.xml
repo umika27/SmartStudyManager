@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    activity_recommend.xml
+    Shows the recommended topic with priority explanation.
+    Strings → @string/  |  Colors → @color/  — no hardcoded values.
+-->
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorBackground"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/label_recommend_header"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorPrimary"
+            android:gravity="center"
+            android:paddingBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/label_recommend_subtitle"
+            android:textSize="13sp"
+            android:textColor="@color/colorTextSecondary"
+            android:gravity="center"
+            android:paddingBottom="24dp"/>
+
+        <!-- No topics message -->
+        <TextView
+            android:id="@+id/tvNoTopics"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/no_topics_available"
+            android:textSize="16sp"
+            android:textColor="@color/colorTextSecondary"
+            android:gravity="center"
+            android:visibility="gone"/>
+
+        <!-- Recommendation Card -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardRecommend"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="6dp"
+            app:cardBackgroundColor="@color/colorCardRecommend">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_recommend_card_header"
+                    android:textSize="14sp"
+                    android:textColor="@color/colorAmberDark"
+                    android:paddingBottom="8dp"/>
+
+                <TextView
+                    android:id="@+id/tvRecommendedName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="—"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/colorTextPrimary"
+                    android:paddingBottom="8dp"/>
+
+                <TextView
+                    android:id="@+id/tvRecommendedSubject"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="—"
+                    android:textSize="15sp"
+                    android:textColor="@color/colorTextSecondary"
+                    android:paddingBottom="6dp"/>
+
+                <TextView
+                    android:id="@+id/tvRecommendedDifficulty"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="—"
+                    android:textSize="15sp"
+                    android:textColor="@color/colorTextPrimary"
+                    android:paddingBottom="6dp"/>
+
+                <TextView
+                    android:id="@+id/tvRecommendedPriority"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="—"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/colorPrimary"
+                    android:paddingBottom="6dp"/>
+
+                <TextView
+                    android:id="@+id/tvRecommendedLastStudied"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="—"
+                    android:textSize="14sp"
+                    android:textColor="@color/colorTextSecondary"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Priority Explanation Card -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            app:cardCornerRadius="10dp"
+            app:cardElevation="2dp"
+            app:cardBackgroundColor="@color/colorCardFormula">
+
+            <TextView
+                android:id="@+id/tvPriorityExplanation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="16dp"
+                android:text="—"
+                android:textSize="14sp"
+                android:textColor="@color/colorBlueDark"
+                android:fontFamily="monospace"/>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Mark as Studied -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnMarkStudied"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginBottom="12dp"
+            android:text="@string/btn_mark_studied_icon"
+            android:textSize="16sp"
+            app:cornerRadius="10dp"/>
+
+        <!-- Refresh -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnRefresh"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="@string/btn_refresh_icon"
+            android:textSize="16sp"
+            app:cornerRadius="10dp"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"/>
+
+    </LinearLayout>
+</ScrollView>

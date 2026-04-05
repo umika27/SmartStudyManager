@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    colors.xml
+    Defines the color palette for the Smart Study Manager app.
+-->
+<resources>
+    <!-- Brand Colors -->
+    <color name="colorPrimary">#1565C0</color>
+    <color name="colorPrimaryDark">#0D47A1</color>
+    <color name="colorAccent">#FF6F00</color>
+
+    <!-- Backgrounds -->
+    <color name="colorBackground">#F5F7FA</color>
+    <color name="colorSurface">#FFFFFF</color>
+
+    <!-- Text -->
+    <color name="colorTextPrimary">#212121</color>
+    <color name="colorTextSecondary">#757575</color>
+
+    <!-- Difficulty Colors -->
+    <color name="colorEasy">#4CAF50</color>
+    <color name="colorMedium">#FF9800</color>
+    <color name="colorHard">#F44336</color>
+
+    <!-- Priority Colors -->
+    <color name="colorPriorityVeryHigh">#B71C1C</color>
+    <color name="colorPriorityHigh">#E65100</color>
+    <color name="colorPriorityMedium">#F9A825</color>
+    <color name="colorPriorityLow">#2E7D32</color>
+
+    <!-- Card / Section Backgrounds -->
+    <color name="colorCardRecommend">#FFF8E1</color>
+    <color name="colorCardFormula">#E3F2FD</color>
+
+    <!-- Accent Label Colors -->
+    <color name="colorAmberDark">#F57F17</color>
+    <color name="colorBlueDark">#1565C0</color>
+</resources>

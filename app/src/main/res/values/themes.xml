@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    themes.xml
+    App-wide Material theme for Smart Study Manager.
+-->
+<resources>
+    <!-- Base application theme -->
+    <style name="Theme.SmartStudyManager" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="android:windowBackground">@color/colorBackground</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <!-- Splash / no action bar variant -->
+    <style name="Theme.SmartStudyManager.NoActionBar" parent="Theme.SmartStudyManager">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+</resources>

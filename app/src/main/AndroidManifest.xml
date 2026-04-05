@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    AndroidManifest.xml
+    Declares all activities and application metadata for Smart Study Manager.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.smartstudymanager">
+
+    <application
+        android:allowBackup="true"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SmartStudyManager">
+
+        <!-- ── Dashboard (Launcher) ──────────────────────────────── -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+        <!-- ── Add Topic ─────────────────────────────────────────── -->
+        <activity
+            android:name=".AddTopicActivity"
+            android:exported="false"
+            android:label="@string/title_add_topic"
+            android:parentActivityName=".MainActivity"/>
+
+        <!-- ── View All Topics ───────────────────────────────────── -->
+        <activity
+            android:name=".ViewTopicsActivity"
+            android:exported="false"
+            android:label="@string/title_view_topics"
+            android:parentActivityName=".MainActivity"/>
+
+        <!-- ── Search Topics ─────────────────────────────────────── -->
+        <activity
+            android:name=".SearchActivity"
+            android:exported="false"
+            android:label="@string/title_search"
+            android:parentActivityName=".MainActivity"
+            android:windowSoftInputMode="adjustResize"/>
+
+        <!-- ── Recommendation ────────────────────────────────────── -->
+        <activity
+            android:name=".RecommendActivity"
+            android:exported="false"
+            android:label="@string/title_recommend"
+            android:parentActivityName=".MainActivity"/>
+
+    </application>
+</manifest>

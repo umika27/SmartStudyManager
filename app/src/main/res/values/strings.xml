@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    strings.xml
+    All user-visible strings for the Smart Study Manager app.
+-->
+<resources>
+    <string name="app_name">Smart Study Manager</string>
+
+    <!-- Dashboard -->
+    <string name="title_dashboard">Dashboard</string>
+    <string name="label_total_topics">Total Topics</string>
+    <string name="label_easy">Easy</string>
+    <string name="label_medium">Medium</string>
+    <string name="label_hard">Hard</string>
+    <string name="label_never_studied">Never Studied</string>
+    <string name="label_recommended">Recommended Next</string>
+
+    <!-- Add Topic -->
+    <string name="title_add_topic">Add New Topic</string>
+    <string name="hint_topic_name">Topic Name</string>
+    <string name="hint_subject">Subject</string>
+    <string name="label_difficulty">Difficulty Level</string>
+    <string name="btn_save">Save Topic</string>
+    <string name="btn_clear">Clear</string>
+
+    <!-- View Topics -->
+    <string name="title_view_topics">All Topics</string>
+    <string name="empty_topics">No topics yet. Tap Add Topic to begin!</string>
+
+    <!-- Search -->
+    <string name="title_search">Search Topics</string>
+    <string name="hint_search">Search by topic or subject…</string>
+
+    <!-- Recommend -->
+    <string name="title_recommend">Study Recommendation</string>
+    <string name="btn_mark_studied">Mark as Studied</string>
+    <string name="btn_refresh">Refresh</string>
+    <string name="no_recommendation">No topics available. Add topics first!</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_delete_title">Delete Topic</string>
+    <string name="dialog_delete_message">Are you sure you want to delete \"%1$s\"?</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_cancel">Cancel</string>
+
+    <!-- Search screen -->
+    <string name="search_prompt">Type above to search topics</string>
+    <string name="search_results_count">%1$d topic(s) found</string>
+    <string name="search_no_results">No topics match your search</string>
+    <string name="search_hint_longpress">💡 Long-press a result to delete it</string>
+    <string name="toast_deleted">🗑️ Deleted \"%1$s\"</string>
+
+    <!-- Recommend screen -->
+    <string name="label_recommend_header">⭐ Study Recommendation</string>
+    <string name="label_recommend_subtitle">Based on difficulty + time since last studied</string>
+    <string name="label_recommend_card_header">📖 Recommended Topic</string>
+    <string name="label_subject_prefix">Subject: %1$s</string>
+    <string name="label_difficulty_prefix">Difficulty: %1$s</string>
+    <string name="label_priority_prefix">Priority Score: %1$d  %2$s</string>
+    <string name="label_last_studied_prefix">Last Studied: %1$s</string>
+    <string name="btn_mark_studied_icon">✅  Mark as Studied</string>
+    <string name="btn_refresh_icon">🔄  Refresh Recommendation</string>
+    <string name="toast_mark_studied">✅ Marked as studied! Priority recalculated.</string>
+    <string name="toast_refreshed">🔄 Refreshed!</string>
+    <string name="no_topics_available">📭 No topics available. Add topics first!</string>
+</resources>

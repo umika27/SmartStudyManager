@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    activity_search.xml
+    Search screen with real-time filtering.
+    Strings → @string/  |  Colors → @color/  — no hardcoded values.
+-->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/colorBackground"
+    android:padding="12dp">
+
+    <!-- Search Field -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:hint="@string/hint_search"
+        app:startIconDrawable="@android:drawable/ic_menu_search"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etSearch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="text"
+            android:imeOptions="actionSearch"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Result count / status line -->
+    <TextView
+        android:id="@+id/tvSearchInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/search_prompt"
+        android:textSize="13sp"
+        android:textColor="@color/colorTextSecondary"
+        android:paddingBottom="4dp"
+        android:gravity="end"/>
+
+    <!-- Long-press hint -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/search_hint_longpress"
+        android:textSize="12sp"
+        android:textColor="@color/colorTextSecondary"
+        android:paddingBottom="8dp"/>
+
+    <!-- Empty-state: shown when query returns no matches -->
+    <TextView
+        android:id="@+id/tvEmpty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/search_no_results"
+        android:textSize="15sp"
+        android:textColor="@color/colorTextSecondary"
+        android:gravity="center"
+        android:paddingTop="32dp"
+        android:visibility="gone"/>
+
+    <!-- Results list -->
+    <ListView
+        android:id="@+id/listViewSearch"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="@android:color/transparent"
+        android:dividerHeight="8dp"/>
+
+</LinearLayout>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    list_item_topic.xml
+    Custom row layout used by TopicAdapter for each Topic in the ListView.
+-->
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardCornerRadius="10dp"
+    app:cardElevation="3dp"
+    app:cardBackgroundColor="@color/colorSurface">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="14dp">
+
+        <!-- Topic Name -->
+        <TextView
+            android:id="@+id/tvTopicName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Topic Name"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorPrimary"
+            android:paddingBottom="4dp"/>
+
+        <!-- Subject -->
+        <TextView
+            android:id="@+id/tvSubject"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Subject"
+            android:textSize="13sp"
+            android:textColor="@color/colorTextSecondary"
+            android:paddingBottom="8dp"/>
+
+        <!-- Difficulty and Priority row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingBottom="4dp">
+
+            <TextView
+                android:id="@+id/tvDifficulty"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Difficulty: Easy"
+                android:textSize="13sp"
+                android:textColor="@color/colorTextPrimary"/>
+
+            <TextView
+                android:id="@+id/tvPriority"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Priority: 🟢 Low"
+                android:textSize="13sp"
+                android:textColor="@color/colorTextPrimary"
+                android:gravity="end"/>
+        </LinearLayout>
+
+        <!-- Last Studied -->
+        <TextView
+            android:id="@+id/tvLastStudied"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Last studied: Never"
+            android:textSize="12sp"
+            android:textColor="@color/colorTextSecondary"/>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

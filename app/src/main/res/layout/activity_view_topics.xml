@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    activity_view_topics.xml
+    Shows all topics in a ListView sorted by priority.
+    Long-press item for delete / mark-studied options.
+-->
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorBackground"
+    android:padding="12dp">
+
+    <!-- Empty state -->
+    <TextView
+        android:id="@+id/tvEmpty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:gravity="center"
+        android:text="📭 No topics yet.\nTap 'Add Topic' to get started!"
+        android:textSize="16sp"
+        android:textColor="@color/colorTextSecondary"
+        android:visibility="gone"/>
+
+    <!-- Hint text -->
+    <TextView
+        android:id="@+id/tvHint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:text="💡 Long-press a topic to mark studied or delete"
+        android:textSize="13sp"
+        android:textColor="@color/colorTextSecondary"
+        android:gravity="center"
+        android:paddingBottom="8dp"/>
+
+    <!-- List -->
+    <ListView
+        android:id="@+id/listViewTopics"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/tvHint"
+        android:divider="@android:color/transparent"
+        android:dividerHeight="8dp"/>
+
+</RelativeLayout>
